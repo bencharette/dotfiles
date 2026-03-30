@@ -1,0 +1,11 @@
+# vim-plug (auto-downloaded)
+autoload/plug.vim
+
+# Compiled files
+*.pyc
+__pycache__/
+
+# Swap/backup files
+*.swp
+*.swo
+*~

@@ -1,0 +1,8 @@
+set number 
+
+call plug#begin()
+	" Color Scheme
+	Plug 'projekt0n/github-nvim-theme'
+call plug#end()
+
+colorscheme evening
